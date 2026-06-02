@@ -188,14 +188,6 @@ MIT licensed.
 
 ---
 
-## Citation
-
-Jung, Y. (2026)  
-PINN-Glycemia: Physics-Informed Neural Networks for Personalized Glucose Dynamics and Metabolic Parameter Estimation  
-https://github.com/ivmon-elab/pinn-glycemia  
-
----
-
 ## License
 
 MIT License
