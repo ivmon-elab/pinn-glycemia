@@ -13,7 +13,7 @@ Physics-Informed Neural Networks for Personalized Glucose Dynamics and Metabolic
 
 PINN-Glycemia is an open-source physics-informed machine learning framework for reconstructing glucose dynamics and learning personalized metabolic parameters from CGM data.
 
-Developed and maintained by ivmon™, it provides an interpretable alternative to black-box predictive models by embedding physiological constraints directly into neural network training.
+Developed and maintained by **ivmon™**, it provides an interpretable alternative to black-box predictive models by embedding physiological constraints directly into neural network training.
 
 ---
 
@@ -48,12 +48,12 @@ $$
 
 Where:
 
-G: interstitial glucose concentration (mg/dL)  
-X: insulin action state (1/min)  
-I: plasma insulin input  
-R_a: rate of glucose appearance (mg/dL/min)  
-G_b: basal glucose concentration  
-I_b: basal insulin level 
+- $G$: interstitial glucose concentration (mg/dL)  
+- $X$: insulin action state (1/min)  
+- $I$: plasma insulin input  
+- $R_a$: rate of glucose appearance (mg/dL/min)  
+- $G_b$: basal glucose concentration  
+- $I_b$: basal insulin level 
 
 ---
 
@@ -65,10 +65,10 @@ Neural network is constrained by physiological differential equations using auto
 ### Personalized Parameter Discovery
 The model learns patient-specific parameters:
 
-- p1 = glucose effectiveness  
-- p2 = insulin clearance rate  
-- p3 = insulin sensitivity  
-- Vg = glucose distribution volume  
+- $p_1$ = glucose effectiveness  
+- $p_2$ = insulin clearance rate  
+- $p_3$ = insulin sensitivity  
+- $V_g$ = glucose distribution volume  
 
 ### Meal Absorption Modeling
 Carbohydrate intake is modeled using delayed exponential decay dynamics.
