@@ -5,13 +5,15 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Research-orange)
 
+**Open-Core Biophysical Engine for Next-Generation Metabolic AI**
+
 Physics-Informed Neural Networks for Personalized Glucose Dynamics and Metabolic Parameter Estimation
 
 ---
 
-PINN-Glycemia is an open-source scientific machine learning toolkit that integrates deep learning with physiological constraints from the Bergman Minimal Model to reconstruct glucose dynamics, estimate latent insulin action, and infer personalized metabolic parameters from Continuous Glucose Monitoring (CGM) data.
+PINN-Glycemia is an open-source physics-informed machine learning framework for reconstructing glucose dynamics and learning personalized metabolic parameters from CGM data.
 
-Developed and maintained by ivmon™, the project provides an interpretable alternative to black-box glucose prediction models by embedding biological laws directly into neural network training.
+Developed and maintained by ivmon™, it provides an interpretable alternative to black-box predictive models by embedding physiological constraints directly into neural network training.
 
 ---
 
@@ -36,18 +38,22 @@ PINN-Glycemia bridges this gap using physics-informed learning.
 
 The system is based on the Bergman Minimal Model:
 
-dG/dt = -(p1 + X) * G + p1 * Gb + Ra
+$$
+\frac{dG}{dt} = -(p_1 + X)G + p_1 G_b + R_a
+$$
 
-dX/dt = -p2 * X + p3 * (I - Ib)
+$$
+\frac{dX}{dt} = -p_2 X + p_3 (I - I_b)
+$$
 
 Where:
 
-G  = glucose concentration  
-X  = insulin action  
-I  = insulin input  
-Ra = glucose appearance from meals  
-Gb = basal glucose  
-Ib = basal insulin  
+G: interstitial glucose concentration (mg/dL)  
+X: insulin action state (1/min)  
+I: plasma insulin input  
+R_a: rate of glucose appearance (mg/dL/min)  
+G_b: basal glucose concentration  
+I_b: basal insulin level 
 
 ---
 
@@ -138,9 +144,9 @@ Evaluated on OhioT1DM benchmark datasets.
 
 Best observed performance:
 
-MARD ~ 2.53% (under specific experimental settings)
+MARD ≈ 2.53% (observed under specific experimental configurations)
 
-This result is a research metric, not a clinical claim.
+This result is a research metric and should not be interpreted as a clinical performance claim.
 
 ---
 
