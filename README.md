@@ -77,13 +77,21 @@ Carbohydrate intake is modeled using delayed exponential decay dynamics.
 
 ## Dataset
 
-This project uses publicly available preprocessed CGM data derived from OhioT1DM:
+This project was developed and tested using publicly available
+OhioT1DM-derived preprocessed datasets.
+
+Data files used in our experiments were obtained from:
 
 https://github.com/SopTax/GlucoseProject/tree/main/Ohio%20Data/Ohio2018_processed
 
-The original OhioT1DM dataset is a standard benchmark in diabetes research.
+The original OhioT1DM dataset was introduced by:
 
-No private or proprietary clinical data is included.
+Marling, C. & Bunescu, R. (2020).
+The OhioT1DM Dataset for Blood Glucose Level Prediction.
+
+PINN-Glycemia does not redistribute the original dataset.
+Users are responsible for obtaining the data from the original sources
+and complying with the applicable dataset licenses and terms of use.
 
 ---
 
