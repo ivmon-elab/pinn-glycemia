@@ -128,8 +128,8 @@ Glucose Dynamics:
 - PINN reconstructed glucose trajectory
 
 Physiological Outputs:
-- Insulin action X(t)
-- Learned physiological parameters (p1, p2, p3, Vg)
+- Insulin action $X(t)$
+- Learned physiological parameters ($p_1$, $p_2$, $p_3$, $V_g$)
 - Meal response dynamics
 
 All outputs are saved to:
